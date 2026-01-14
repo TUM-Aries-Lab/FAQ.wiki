@@ -2,7 +2,7 @@ Welcome to the FAQ wiki!
 
 # Frequently Asked Questions
 
-## BNO055
+## BNO055 IMU
 <details>
 <summary>All Issues</summary>
 
