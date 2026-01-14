@@ -11,3 +11,4 @@ When adding a new issue, please add a hyper link to the source (if possible) and
 Your content
 </details>
 ```
+In addition, each new sensor or device should be a new page on this Wiki.
