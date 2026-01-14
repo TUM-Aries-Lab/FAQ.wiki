@@ -1,6 +1,3 @@
-## BNO055 IMU
-<details>
-<summary>All Issues</summary>
 
 <details>
 <summary><a href="https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/faqs#faq-2974424" target="_blank">I'm sometimes losing data over I2C, what can I do about this?</a></summary>
@@ -8,6 +5,4 @@
 </details>
 
 <details> <summary>Add Another</summary>
-</details>
-
 </details>
