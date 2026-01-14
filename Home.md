@@ -4,3 +4,10 @@ Welcome to the FAQ wiki!
 Please update the following pages with your issues and solutions when possible. This has the potential to save you and your colleagues lots of wasted time!
 
 When adding a new issue, please add a hyper link to the source (if possible) and copy the drop down format that is currently shown. The snippet below gives you an example.
+
+```
+<details>
+<summary><a href="link" target="_blank">title</a></summary>
+Your content
+</details>
+```
