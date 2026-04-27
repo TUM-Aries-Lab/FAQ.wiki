@@ -1,5 +1,5 @@
 <details>
-<summary><a href="link" target="_blank">Loud motor noise & low torque values</a></summary>
+<summary>Loud motor noise & low torque values</summary>
 The motor gives out torque values which are extremely low (almost around 0) and the motor becomes loud when adding a lot to it while its running.
 
 Possible Solution: Check in the CubeMarstool under debug, if all the motor settings are set correctly, especially the set_can_time_out value should be set to 0.
